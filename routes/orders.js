@@ -1,5 +1,5 @@
 import express from 'express';
-import Order from '../models/order.js';
+import Order from '../models/Order.js';
 import authMiddleware from '../middleware/auth.js';
 
 const router = express.Router();

@@ -2,7 +2,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 import mongoose from 'mongoose';
-import User from './models/user.js';
+import User from './models/User.js';
 
 async function createAdmin() {
   try {
